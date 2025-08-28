@@ -1,0 +1,5 @@
+{
+  "name": "CoupleGen",
+  "description": "An application that generates a realistic couple photo from individual photos of a male and a female, using generative AI. Users can provide an optional prompt to describe the scene.",
+  "requestFramePermissions": []
+}
